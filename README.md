@@ -29,7 +29,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/omer-nacar"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-en-dark.svg"><img src="profile/cards/link-linkedin-en-light.svg" width="49%" alt="LinkedIn"></picture></a>
-<a href="mailto:nacaromer630@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-en-dark.svg"><img src="profile/cards/link-email-en-light.svg" width="49%" alt="Email me"></picture></a>
+<a href="mailto:ncromer630@hotmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-en-dark.svg"><img src="profile/cards/link-email-en-light.svg" width="49%" alt="Email me"></picture></a>
 </p>
 
 <details>
