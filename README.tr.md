@@ -13,6 +13,16 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-tr-dark.svg"><img src="profile/cards/project-kampus-tr-light.svg" width="49%" alt="Kampüs Etkinlikleri. JWT girişli, sahiplik kurallı ve belgelenmiş REST API'li tam kapsamlı etkinlik uygulaması. Canlı uygulama"></picture></a>
 </p>
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-tr-dark.svg"><img src="profile/cards/live-tr-light.svg" width="100%" alt="2.621 son bir yıldaki katkı"></picture></p>
+
+**Son güncellenen açık repolar**
+
+- [seyit-web](https://github.com/ncromer63/seyit-web): Seyit telefon paneli (derlenmiş PWA) · JavaScript
+- [waste](https://github.com/ncromer63/waste): WASTE — organik atık teslimi, görevli doğrulaması, puan ve şeffaflık defteri (React, Express, Prisma) · TypeScript
+- [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri) · JavaScript
+- [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend) · TypeScript
+- [Adam_Asmaca_v1](https://github.com/ncromer63/Adam_Asmaca_v1) · Java
+
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-tr-dark.svg"><img src="profile/cards/chain-tr-light.svg" width="100%" alt="2024, Bilgisayar Mühendisliği, Süleyman Demirel Üniversitesi. 2025, BLOKAID, Türkiye 4.sü, TEKNOFEST Blokzincir finalisti. Nis 2026, Cisco Network Technician, Kariyer yolu tamamlandı. 2026, MÜHÜR, Türkiye 5.si, TEKNOFEST Blokzincir finalisti. Ara 2026, WASTE, KodRota 2026 takım projesi. Sıradaki blok, Staj, Ekibinizi bekliyor"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-tr-dark.svg"><img src="profile/cards/stack-tr-light.svg" width="100%" alt="Güvenlik: Wireshark, Nmap, Burp Suite, Autopsy, JWT, Delil zinciri. Blokzincir: Solidity, Ethereum, Solana, Hardhat, Web3.py, Merkle ağacı. Backend: Python, FastAPI, Node.js, SQLAlchemy, SQLite, WebSocket, Pytest. Web + Ops: JavaScript, TypeScript, React, Docker, Linux, GitHub Actions"></picture></p>
