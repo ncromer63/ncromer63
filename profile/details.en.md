@@ -11,11 +11,19 @@
 - Owned the security layer: demo interfaces for AML monitoring, wallet tracking and transaction exploring
 - Designed an application flow that shows anonymous IDs instead of real names
 
+**haci**, privacy-first personal assistant for Windows (solo, release candidate)
+- Chats with a local model through Ollama; history is encrypted with SQLCipher
+- Classifies and masks sensitive data; a single egress gate and an audit log control what can leave the machine
+
 **WASTE**, organic waste delivery and reward app (team Growtogether, KodRota 2026)
 - React, Express, TypeScript and Prisma; staff-verified deliveries and a hash-linked transparency ledger
 
 **Career Hub**, local internship tracker (solo)
 - Python and SQLite with no external packages, token-protected REST API, 517 automated tests
+
+**Seyit**, desktop companion for Windows built with Tauri: tasks, prayer times, focus timer (solo)
+
+**Fitbiz**, healthy-living mobile app in development with React Native, Expo and Supabase (solo)
 
 **Certificates:** Cisco Network Technician Career Path · Sibervatan Cyber Security Bootcamp · Turkish Cyber Security Cluster Winter Camp · BTK Academy Digital Forensics
 

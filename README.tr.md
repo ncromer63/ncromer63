@@ -7,6 +7,8 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-muhur-tr-dark.svg"><img src="profile/cards/project-muhur-tr-light.svg" width="49%" alt="MÜHÜR. Deepfake içeriği tespit eder, adli delili Ethereum'a mühürler. Güvenlik ve backend tarafında çalıştım. TEKNOFEST 2026, Türkiye 5.si"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-blokaid-tr-dark.svg"><img src="profile/cards/project-blokaid-tr-light.svg" width="49%" alt="BLOKAID. Yardımları Solana üzerinde izlenebilir kılan bağış platformu prototipi. Güvenlik katmanını üstlendim. TEKNOFEST 2025, Türkiye 4.sü"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-haci-tr-dark.svg"><img src="profile/cards/project-haci-tr-light.svg" width="49%" alt="haci. Yerel modelle çalışan, gizlilik öncelikli kişisel asistan. Veri dışarı yalnız denetimli tek kapıdan çıkar. Bireysel proje, sürüm adayı"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kariyer-tr-dark.svg"><img src="profile/cards/project-kariyer-tr-light.svg" width="49%" alt="Kariyer Merkezi. Staj ilanlarını toplar, uygunluğu kaynaktan alıntılanan kanıtla belirler. Bireysel proje, 517 otomatik test"></picture>
 <a href="https://github.com/ncromer63/waste"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-waste-tr-dark.svg"><img src="profile/cards/project-waste-tr-light.svg" width="49%" alt="WASTE. Organik atık teslimini kaydeder, doğrular, ödüllendirir. Kayıtlar zincirleme özetle bağlıdır. Takım projesi, kodu gör"></picture></a>
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-tr-dark.svg"><img src="profile/cards/project-kampus-tr-light.svg" width="49%" alt="Kampüs Etkinlikleri. JWT girişli, sahiplik kurallı ve belgelenmiş REST API'li tam kapsamlı etkinlik uygulaması. Canlı uygulama"></picture></a>
 </p>
@@ -33,11 +35,19 @@
 - Güvenlik katmanı bendeydi: AML izleme, cüzdan takibi ve işlem gezgini demo arayüzleri
 - Gerçek ad yerine gizli kimlik kodu gösteren başvuru akışını tasarladım
 
+**haci**, Windows için gizlilik öncelikli kişisel asistan (bireysel, sürüm adayı)
+- Ollama üzerinden yerel modelle sohbet eder; geçmişi SQLCipher ile şifreler
+- Hassas veriyi sınıflandırıp maskeler; dışarı çıkışı tek kapı ve denetim kaydı kontrol eder
+
 **WASTE**, organik atık teslim ve ödül uygulaması (Growtogether takımı, KodRota 2026)
 - React, Express, TypeScript ve Prisma; görevli doğrulamalı teslim ve zincirleme özetli şeffaflık defteri
 
 **Kariyer Merkezi**, yerel staj takip uygulaması (bireysel)
 - Harici paket kullanmadan Python ve SQLite, token korumalı REST API, 517 otomatik test
+
+**Seyit**, Tauri ile yazılmış Windows masaüstü maskotu: görevler, namaz vakitleri, odak sayacı (bireysel)
+
+**Fitbiz**, React Native, Expo ve Supabase ile geliştirilen sağlıklı yaşam uygulaması (bireysel)
 
 **Sertifikalar:** Cisco Network Technician Career Path · Sibervatan Siber Güvenlik Bootcamp · Siber Güvenlik Kümelenmesi Kış Kampı · BTK Akademi Adli Bilişim
 

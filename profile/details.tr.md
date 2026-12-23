@@ -11,11 +11,19 @@
 - Güvenlik katmanı bendeydi: AML izleme, cüzdan takibi ve işlem gezgini demo arayüzleri
 - Gerçek ad yerine gizli kimlik kodu gösteren başvuru akışını tasarladım
 
+**haci**, Windows için gizlilik öncelikli kişisel asistan (bireysel, sürüm adayı)
+- Ollama üzerinden yerel modelle sohbet eder; geçmişi SQLCipher ile şifreler
+- Hassas veriyi sınıflandırıp maskeler; dışarı çıkışı tek kapı ve denetim kaydı kontrol eder
+
 **WASTE**, organik atık teslim ve ödül uygulaması (Growtogether takımı, KodRota 2026)
 - React, Express, TypeScript ve Prisma; görevli doğrulamalı teslim ve zincirleme özetli şeffaflık defteri
 
 **Kariyer Merkezi**, yerel staj takip uygulaması (bireysel)
 - Harici paket kullanmadan Python ve SQLite, token korumalı REST API, 517 otomatik test
+
+**Seyit**, Tauri ile yazılmış Windows masaüstü maskotu: görevler, namaz vakitleri, odak sayacı (bireysel)
+
+**Fitbiz**, React Native, Expo ve Supabase ile geliştirilen sağlıklı yaşam uygulaması (bireysel)
 
 **Sertifikalar:** Cisco Network Technician Career Path · Sibervatan Siber Güvenlik Bootcamp · Siber Güvenlik Kümelenmesi Kış Kampı · BTK Akademi Adli Bilişim
 

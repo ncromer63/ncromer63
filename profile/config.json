@@ -107,6 +107,30 @@
     "TEKNOFEST 2025, 4th in Türkiye"
    ],
    [
+    "haci",
+    "haci",
+    "Privacy-first personal assistant on a local model. Data can leave only through one audited gate.",
+    "Python",
+    [
+     "FastAPI",
+     "React",
+     "Tauri",
+     "SQLCipher"
+    ],
+    "Solo project, release candidate"
+   ],
+   [
+    "kariyer",
+    "Career Hub",
+    "Collects internship postings and decides eligibility with evidence quoted from the source.",
+    "Python",
+    [
+     "SQLite",
+     "REST API"
+    ],
+    "Solo project, 517 automated tests"
+   ],
+   [
     "waste",
     "WASTE",
     "Records, verifies and rewards organic waste deliveries, with a hash-linked public ledger.",
@@ -170,7 +194,16 @@
    "Next block",
    "Internship",
    "Waiting for your team"
-  ]
+  ],
+  "live": {
+   "locale": "en-US",
+   "title": "Live from GitHub",
+   "updated": "Updated",
+   "total": "contributions in the last year",
+   "active": "active days",
+   "streak": "days in the longest streak",
+   "repos": "Recently updated public repos"
+  }
  },
  "tr": {
   "role": "Güvenlik, blokzincir ve backend",
@@ -267,6 +300,30 @@
     "TEKNOFEST 2025, Türkiye 4.sü"
    ],
    [
+    "haci",
+    "haci",
+    "Yerel modelle çalışan, gizlilik öncelikli kişisel asistan. Veri dışarı yalnız denetimli tek kapıdan çıkar.",
+    "Python",
+    [
+     "FastAPI",
+     "React",
+     "Tauri",
+     "SQLCipher"
+    ],
+    "Bireysel proje, sürüm adayı"
+   ],
+   [
+    "kariyer",
+    "Kariyer Merkezi",
+    "Staj ilanlarını toplar, uygunluğu kaynaktan alıntılanan kanıtla belirler.",
+    "Python",
+    [
+     "SQLite",
+     "REST API"
+    ],
+    "Bireysel proje, 517 otomatik test"
+   ],
+   [
     "waste",
     "WASTE",
     "Organik atık teslimini kaydeder, doğrular, ödüllendirir. Kayıtlar zincirleme özetle bağlıdır.",
@@ -330,6 +387,15 @@
    "Sıradaki blok",
    "Staj",
    "Ekibinizi bekliyor"
-  ]
+  ],
+  "live": {
+   "locale": "tr-TR",
+   "title": "GitHub'dan canlı",
+   "updated": "Güncellendi:",
+   "total": "son bir yıldaki katkı",
+   "active": "aktif gün",
+   "streak": "günlük en uzun seri",
+   "repos": "Son güncellenen açık repolar"
+  }
  }
 }

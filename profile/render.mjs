@@ -4,7 +4,7 @@ const D = path.dirname(fileURLToPath(import.meta.url)), J = f => JSON.parse(fs.r
 const T = {
   dark: { bg: "#0B1424", bd: "#22324D", tx: "#F3EBD8", mu: "#9AA8BF", ac: "#E3AC3F", hi: "#FFE3A0", chip: "#111D33", empty: "#16243F", lv: ["#16243F", "#2B3450", "#5C4C2B", "#94702B", "#E3AC3F"], ph: ["#2A3550", "#4A4636", "#6E582F", "#96732F", "#BC8F36", "#E3AC3F", "#FFD983"] },
   light: { bg: "#FBF8F1", bd: "#E2D9C5", tx: "#14213A", mu: "#5F6B80", ac: "#95660A", hi: "#D9A63A", chip: "#F4EEE0", empty: "#EAE2CF", lv: ["#EAE2CF", "#E9D9AE", "#DDBB66", "#C8952B", "#14213A"], ph: ["#14213A", "#3A3B3F", "#6B5526", "#966B14", "#BC8A2A", "#D6AE5C", "#E8CF98"] } };
-const F = { A: "01110 10001 10001 11111 10001 10001 10001", C: "01111 10000 10000 10000 10000 10000 01111", E: "11111 10000 10000 11110 10000 10000 11111", M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 11001 10101 10011 10001 10001 10001", "Ö": "01110 10001 10001 10001 10001 10001 01110", R: "11110 10001 10001 11110 10100 10010 10001", 1: "00100 01100 00100 00100 00100 00100 01110", 4: "00010 00110 01010 10010 11111 00010 00010", 5: "11111 10000 11110 00001 00001 10001 01110", 7: "11111 00001 00010 00100 01000 01000 01000" };
+const F = { A: "01110 10001 10001 11111 10001 10001 10001", C: "01111 10000 10000 10000 10000 10000 01111", E: "11111 10000 10000 11110 10000 10000 11111", M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 11001 10101 10011 10001 10001 10001", "Ö": "01110 10001 10001 10001 10001 10001 01110", R: "11110 10001 10001 11110 10100 10010 10001", 0: "01110 10001 10011 10101 11001 10001 01110", 2: "01110 10001 00001 00110 01000 10000 11111", 3: "11110 00001 00001 01110 00001 00001 11110", 6: "01110 10000 10000 11110 10001 10001 01110", 8: "01110 10001 10001 01110 10001 10001 01110", 9: "01110 10001 10001 01111 00001 00001 01110", 1: "00100 01100 00100 00100 00100 00100 01110", 4: "00010 00110 01010 10010 11111 00010 00010", 5: "11111 10000 11110 00001 00001 10001 01110", 7: "11111 00001 00010 00100 01000 01000 01000" };
 const L0 = 14, S0 = 6; // dongu suresi ve baslangic ani: kart bitmis halde acilir
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -30,7 +30,18 @@ const CSS = `@font-face{font-display:swap;font-family:F;src:url(data:font/woff;b
 const svg = (w, h, t, label, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label).replace(/"/g, "&quot;")}"><style>${CSS}</style>${r(1, 1, w - 2, h - 2, t.bg, 16, `stroke="${t.bd}" stroke-width="2"`)}${body}</svg>`;
 const title = (t, a, b = "") => tx(36, 54, a, 30, t.tx, "b") + (b ? tx(1244, 53, b, 20, t.mu, "r", 'text-anchor="end"') : "");
 
+const LIVE = fs.existsSync(D + "/data.json") ? J("data.json") : null; // fetch.mjs yazar
 const art = {
+  haci(t) { // sohbet yerelde kalir, disari cikan tek paket kapida maskelenir
+    let b = r(44, 38, 262, 140, t.chip, 10, `stroke="${t.bd}" stroke-width="2"`) + mono(60, 64, "127.0.0.1", 15, t.mu);
+    [[60, 78, 120, 0], [146, 108, 144, 1.2], [60, 138, 168, 2.4]].forEach(([x, y, w, d], i) => { b += `<g ${an("pop", .6 + d)}>${r(x, y, w, 22, i === 1 ? t.lv[2] : t.empty, 7)}</g>`; const p = new Px(); for (let k = 0; k < Math.floor((w - 20) / 12); k++) p.add(i === 1 ? t.hi : t.ac, "k", (.8 + d + k * .07).toFixed(2), x + 11 + k * 12, y + 8, 6); b += p.out(); });
+    const g = new Px(); for (let y = 0; y < 11; y++) for (let x = 0; x < 2; x++) g.add(y === 5 ? t.hi : t.ac, "", 0, 366 + x * 13, 40 + y * 12.6, 9); b += `<line x1="306" x2="574" y1="107" y2="107" stroke="${t.bd}" stroke-width="3" stroke-dasharray="5 9"/>` + g.out();
+    b += `<g ${an("mv", 0, 3.5, ";--x:44px")}>${r(312, 100, 14, 14, t.hi, 3)}</g>`;
+    const c = new Px(); [0, 1, 2, 3, 4, 5].forEach(i => c.add(t.lv[2], "g", i, 424 + i * 25, 100, 14)); return b + c.out() + r(416, 86, 158, 42, "none", 9, `stroke="${t.bd}" stroke-width="2"`); },
+  kariyer(t) { // ilanlar akar, her biri kanitla dort sonuctan birini alir
+    let b = ""; [0, 1, 2, 3].forEach(i => { const y = 40 + i * 35, w = [168, 120, 196, 146][i]; b += r(44, y, 330, 27, t.chip, 7, `stroke="${t.bd}" stroke-width="2"`) + r(56, y + 9, w, 9, t.lv[1], 3) + `<g ${an("sx", .6 + i * .8)}>${r(56, y + 9, w, 9, t.lv[3], 3)}</g>`; const p = new Px(); for (let k = 0; k < 5; k++) p.add(k < [5, 3, 1, 2][i] ? t.ac : t.empty, k < [5, 3, 1, 2][i] ? "k" : "", (1 + i * .8 + k * .12).toFixed(2), 290 + k * 15, y + 8, 10); b += p.out(); });
+    b += `<g ${an("scan", 0, 7, ";--y:140px")}>${r(38, 36, 342, 3, t.hi, 1)}</g>`;
+    const m = new Px(), o = "0011100 0100010 1000001 1000001 1000001 0100010 0011110 0000011 0000001".split(" "); o.forEach((R, y) => [...R].forEach((v, x) => v === "1" && m.add(t.ac, "", 0, 428 + x * 16, 40 + y * 15.5, 11))); [[2, 3], [3, 4], [4, 3], [5, 2]].forEach(([x, y], i) => m.add(t.hi, "k", (3 + i * .2).toFixed(2), 428 + x * 16, 40 + y * 15.5, 11)); return b + m.out(); },
   muhur(t) { // yuz taranir, 5 kanal olculur, sonuc muhurlenir
     const face = "00011111000 00111111100 01111111110 01111111110 01001110010 01001110010 01111111110 01110111110 01111111110 01100000110 00111111100 00011111000 00001110000".split(" "), sh = { 3: 2, 4: 2, 8: -1, 9: -1 }, p = new Px(), q = new Px(), gl = new Px();
     face.forEach((R, y) => [...R].forEach((v, x) => { p.add(t.empty, "", 0, 62 + x * 12, 40 + y * 12, 8); if (v === "1") { p.add(t.lv[3], "", 0, 62 + x * 12, 40 + y * 12, 8); if (sh[y] && x > 5) gl.add(t.ac, "g", y > 5 ? 1 : 0, 62 + (x + sh[y]) * 12, 40 + y * 12, 8); else if (y < 3 || x === 1 || x === 9) q.add(t.ac, "k", (1 + y * .22).toFixed(2), 62 + x * 12, 40 + y * 12, 8); } }));
@@ -54,6 +65,7 @@ const art = {
     b += p.out() + r(46, 40, 234, 9, t.ac, 3) + `<g ${an("pop", 2.8)}><rect x="161" y="103" width="28" height="28" rx="6" fill="none" stroke="${t.hi}" stroke-width="4"/></g>`;
     b += r(318, 40, 256, 136, t.chip, 10, `stroke="${t.bd}" stroke-width="2"`); [["POST /auth/login", "200"], ["POST /events", "201"], ["GET /events", "200"]].forEach(([a, c], i) => { b += mono(334, 76 + i * 38, a, 18, t.tx) + `<g ${an("pop", 1.4 + i * .8)}>${mono(558, 76 + i * 38, c, 18, t.ac, 'text-anchor="end" font-weight="700"')}</g>`; }); return b; }
 };
+const pix = (m, s, x0, y0, p, c) => [...s].forEach((ch, i) => F[ch].split(" ").forEach((R, y) => [...R].forEach((v, k) => { if (v !== "1") return; const X = x0 + (i * 6 + k) * p + 1, Y = y0 + y * p + 1, d = (i * 6 + k) * .05; m.add(c, "k", d.toFixed(2), X, Y, p - 4); })));
 const cards = {
   header(L, t) {
     seed = 7; const m = new Px(), top = new Px();
@@ -69,6 +81,13 @@ const cards = {
     b += tx(772, 206, n, 30, t.ac, "b") + tx(772 + wd(n, 30, "b") + 10, 206, a, 22, t.tx, "b") + tx(1244, 54, c, 18, t.mu, "r", 'text-anchor="end"');
     return svg(1280, 230, t, L.proof.map(([p, q, z]) => p + (q.startsWith("th ") ? "" : " ") + q + ", " + z).join(". "), b + m.out());
   },
+  ...(LIVE ? { live(L, t) {
+    const V = L.live, fmt = n => n.toLocaleString(V.locale), W = LIVE.weeks.slice(-53), days = W.flat(), n = String(LIVE.total); let b = title(t, V.title, V.updated + " " + new Date(LIVE.at).toLocaleDateString(V.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Istanbul" })); const m = new Px(), mx = Math.max(1, ...days) , q = [...days].filter(Boolean).sort((a, c) => a - c), lvl = v => !v ? 0 : 1 + [.4, .7, .9].filter(p => v > q[Math.floor((q.length - 1) * p)]).length;
+    pix(m, n, 36, 84, 11, t.ac); const X = 36 + (n.length * 6 - 1) * 11 + 24; b += wrap(V.total, 24, 1244 - X).slice(0, 1).map(l => tx(X, 116, l, 28, t.tx, "b")).join("");
+    let run = 0, best = 0; days.forEach(v => { run = v ? run + 1 : 0; best = Math.max(best, run); }); b += tx(X, 148, `${fmt(days.filter(Boolean).length)} ${V.active}, ${fmt(best)} ${V.streak}`, 22, t.mu);
+    W.forEach((w, x) => w.forEach((v, y) => { m.add(t.lv[0], "", 0, 37 + x * 23, 188 + y * 23, 17); if (v) m.add(t.lv[lvl(v)], "k", (x * .07 + y * .03).toFixed(2), 37 + x * 23, 188 + y * 23, 17); }));
+    return svg(1280, 372, t, `${fmt(LIVE.total)} ${V.total}`, b + m.out());
+  } } : {}),
   chain(L, t) {
     const B = build(L.chain), W = 376, H = 148, G = 40; let b = title(t, ...L.chainTitle); const pos = i => [36 + (i % 3) * (W + G), 82 + Math.floor(i / 3) * (H + 44)];
     const y1 = 82 + H / 2, y2 = y1 + H + 44, my = 82 + H + 22; b += `<path d="M36 ${y1}H1256V${my}H18V${y2}H1244" fill="none" stroke="${t.bd}" stroke-width="4"/><path d="M36 ${y1}H1256V${my}H18V${y2}H1244" fill="none" stroke="${t.ac}" stroke-width="3" stroke-dasharray="8 20" ${an("dash", 0, 4)}/>`;
@@ -84,7 +103,7 @@ const cards = {
     L.stack.forEach(([g, it], i) => { const y = 82 + i * 58; b += tx(36, y + 29, g, 23, t.ac, "b"); let x = 190; it.forEach(s => { const w = Math.round(wd(s, 22) + 50); b += r(x, y, w, 43, t.chip, 9, `stroke="${t.bd}" stroke-width="2"`) + r(x + 14, y + 16, 11, 11, t.lv[2], 3) + `<g ${an("g", d++ * .17, 4)}>${r(x + 14, y + 16, 11, 11, t.ac, 3)}</g>` + tx(x + 35, y + 29, s, 22, t.tx); x += w + 12; }); if (x > 1256) console.warn("TASMA", g, x); });
     return svg(1280, 330, t, L.stack.map(s => s[0] + ": " + s[1].join(", ")).join(". "), b);
   },
-  ...Object.fromEntries([0, 1, 2, 3].map(i => ["project-" + C.en.projects[i][0], (L, t) => {
+  ...Object.fromEntries(C.en.projects.map((_, i) => ["project-" + C.en.projects[i][0], (L, t) => {
     const [id, n, s, lang, tags, cta] = L.projects[i], link = C.urls[id]; let b = r(20, 20, 590, 180, t.bg, 10) + art[id](t) + `<line x1="2" x2="628" y1="212" y2="212" stroke="${t.bd}" stroke-width="2"/>` + tx(30, 258, n, 34, t.tx, "b");
     const ls = wrap(s, 23, 570); if (ls.length > 2) console.warn("UZUN", id); ls.forEach((l, k) => b += tx(30, 293 + k * 30, l, 23, t.mu));
     b += tx(30, 364, [lang, ...tags].join(", "), 21, t.tx) + tx(30, 401, cta + (link ? " →" : ""), 22, t.ac, "b");
@@ -93,11 +112,12 @@ const cards = {
   ...Object.fromEntries(["linkedin", "email"].map((k, i) => ["link-" + k, (L, t) => svg(630, 84, t, L.btn[i], r(28, 32, 20, 20, t.ac, 5) + tx(64, 52, L.btn[i], 28, t.tx, "b") + `<g ${an("g", i * .5, 2.4)}>${tx(600, 52, "→", 28, t.ac, "b", 'text-anchor="end"')}</g>`)]))
 };
 fs.mkdirSync(D + "/cards", { recursive: true }); const saved = {};
+const repos = L => LIVE.repos.length ? [`**${L.live.repos}**`, "", ...LIVE.repos.map(p => `- [${p.name}](${p.url})${p.description ? ": " + p.description.replace(/[\r\n<>[\]]/g, " ") : ""}${p.language ? ` · ${p.language}` : ""}`)].join("\n") : "";
 for (const l of ["en", "tr"]) {
   const L = C[l], alt = {}; saved[l] = build(L.chain).map(b => b.hash);
   for (const k in cards) for (const th of ["dark", "light"]) { const s = cards[k](L, T[th]); alt[k] = s.match(/aria-label="([^"]*)"/)[1]; fs.writeFileSync(`${D}/cards/${k}-${l}-${th}.svg`, s); }
   const pic = (k, w, href) => { const p = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${k}-${l}-dark.svg"><img src="profile/cards/${k}-${l}-light.svg" width="${w}" alt="${alt[k]}"></picture>`; return href ? `<a href="${href}">${p}</a>` : p; };
   const pair = a => `<p align="center">\n${a.join("\n")}\n</p>`, pr = L.projects.map(p => pic("project-" + p[0], "49%", C.urls[p[0]]));
-  fs.writeFileSync(`${D}/../${l === "en" ? "README.md" : "README.tr.md"}`, [`<p align="right">${l === "en" ? '<b>English</b> · <a href="README.tr.md">Türkçe</a>' : '<a href="README.md">English</a> · <b>Türkçe</b>'}</p>`, ...["header", "proof"].map(k => `<p>${pic(k, "100%")}</p>`), pair(pr), `<p>${pic("chain", "100%")}</p>`, `<p>${pic("stack", "100%")}</p>`, pair(["linkedin", "email"].map(k => pic("link-" + k, "49%", C.links[k]))), fs.readFileSync(`${D}/details.${l}.md`, "utf8").trim()].join("\n\n") + "\n");
+  fs.writeFileSync(`${D}/../${l === "en" ? "README.md" : "README.tr.md"}`, [`<p align="right">${l === "en" ? '<b>English</b> · <a href="README.tr.md">Türkçe</a>' : '<a href="README.md">English</a> · <b>Türkçe</b>'}</p>`, ...["header", "proof"].map(k => `<p>${pic(k, "100%")}</p>`), pair(pr), ...(LIVE ? [`<p>${pic("live", "100%")}</p>`, repos(L)] : []), `<p>${pic("chain", "100%")}</p>`, `<p>${pic("stack", "100%")}</p>`, pair(["linkedin", "email"].map(k => pic("link-" + k, "49%", C.links[k]))), fs.readFileSync(`${D}/details.${l}.md`, "utf8").trim()].join("\n\n") + "\n");
 }
 fs.writeFileSync(D + "/chain.json", JSON.stringify(saved, null, 1));
