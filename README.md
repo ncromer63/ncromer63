@@ -13,15 +13,15 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-en-dark.svg"><img src="profile/cards/project-kampus-en-light.svg" width="49%" alt="Campus Events. Full-stack event app with JWT login, ownership rules and a documented REST API. Open live app"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="2,621 contributions in the last year"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="2,622 contributions in the last year"></picture></p>
 
 **Recently updated public repos**
 
 - [seyit-web](https://github.com/ncromer63/seyit-web): Seyit telefon paneli (derlenmiş PWA) · JavaScript
+- [seyit](https://github.com/ncromer63/seyit): Seyit — Osmanlı masaüstü maskotu: namaz vakitleri, vazifeler, su, nasihat (Tauri, Windows) · TypeScript
 - [waste](https://github.com/ncromer63/waste): WASTE — organik atık teslimi, görevli doğrulaması, puan ve şeffaflık defteri (React, Express, Prisma) · TypeScript
 - [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri) · JavaScript
 - [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend) · TypeScript
-- [Adam_Asmaca_v1](https://github.com/ncromer63/Adam_Asmaca_v1) · Java
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-en-dark.svg"><img src="profile/cards/chain-en-light.svg" width="100%" alt="2024, Computer Engineering, Süleyman Demirel University. 2025, BLOKAID, 4th in Türkiye, TEKNOFEST Blockchain finalist. Apr 2026, Cisco Network Technician, Career path completed. 2026, MÜHÜR, 5th in Türkiye, TEKNOFEST Blockchain finalist. Dec 2026, WASTE, KodRota 2026 team project. Next block, Internship, Waiting for your team"></picture></p>
 
