@@ -1,0 +1,335 @@
+{
+ "username": "ncromer63",
+ "name": [
+  "ÖMER",
+  "NACAR"
+ ],
+ "links": {
+  "linkedin": "https://www.linkedin.com/in/omer-nacar",
+  "email": "mailto:nacaromer630@gmail.com"
+ },
+ "urls": {
+  "waste": "https://github.com/ncromer63/waste",
+  "kampus": "https://kampus-etkinlikleri-seven.vercel.app"
+ },
+ "en": {
+  "role": "Security, blockchain and backend",
+  "sub": "3rd-year Computer Engineering student, Isparta, Türkiye",
+  "open": "Open to internship, part-time and junior roles",
+  "proofTitle": "Results",
+  "proof": [
+   [
+    "4",
+    "th in Türkiye",
+    "TEKNOFEST 2025 Blockchain"
+   ],
+   [
+    "5",
+    "th in Türkiye",
+    "TEKNOFEST 2026 Blockchain"
+   ],
+   [
+    "517",
+    "automated tests in Career Hub",
+    "One square per test"
+   ]
+  ],
+  "stackTitle": "Tools I use",
+  "stack": [
+   [
+    "Security",
+    [
+     "Wireshark",
+     "Nmap",
+     "Burp Suite",
+     "Autopsy",
+     "JWT",
+     "Chain of custody"
+    ]
+   ],
+   [
+    "Blockchain",
+    [
+     "Solidity",
+     "Ethereum",
+     "Solana",
+     "Hardhat",
+     "Web3.py",
+     "Merkle trees"
+    ]
+   ],
+   [
+    "Backend",
+    [
+     "Python",
+     "FastAPI",
+     "Node.js",
+     "SQLAlchemy",
+     "SQLite",
+     "WebSocket",
+     "Pytest"
+    ]
+   ],
+   [
+    "Web + Ops",
+    [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Docker",
+     "Linux",
+     "GitHub Actions"
+    ]
+   ]
+  ],
+  "projects": [
+   [
+    "muhur",
+    "MÜHÜR",
+    "Detects deepfakes and seals the forensic evidence on Ethereum. I worked on security and backend.",
+    "Python",
+    [
+     "FastAPI",
+     "Solidity",
+     "Docker"
+    ],
+    "TEKNOFEST 2026, 5th in Türkiye"
+   ],
+   [
+    "blokaid",
+    "BLOKAID",
+    "Donation platform prototype that makes aid traceable on Solana. I owned the security layer.",
+    "Solana",
+    [
+     "AML panel",
+     "KYC flow"
+    ],
+    "TEKNOFEST 2025, 4th in Türkiye"
+   ],
+   [
+    "waste",
+    "WASTE",
+    "Records, verifies and rewards organic waste deliveries, with a hash-linked public ledger.",
+    "TypeScript",
+    [
+     "React",
+     "Express",
+     "Prisma"
+    ],
+    "Team project, view code"
+   ],
+   [
+    "kampus",
+    "Campus Events",
+    "Full-stack event app with JWT login, ownership rules and a documented REST API.",
+    "JavaScript",
+    [
+     "React",
+     "Express",
+     "MongoDB"
+    ],
+    "Open live app"
+   ]
+  ],
+  "btn": [
+   "LinkedIn",
+   "Email me"
+  ],
+  "chainTitle": [
+   "The chain so far",
+   "Each block carries the SHA-256 hash of the one before it"
+  ],
+  "chain": [
+   [
+    "2024",
+    "Computer Engineering",
+    "Süleyman Demirel University"
+   ],
+   [
+    "2025",
+    "BLOKAID, 4th in Türkiye",
+    "TEKNOFEST Blockchain finalist"
+   ],
+   [
+    "Apr 2026",
+    "Cisco Network Technician",
+    "Career path completed"
+   ],
+   [
+    "2026",
+    "MÜHÜR, 5th in Türkiye",
+    "TEKNOFEST Blockchain finalist"
+   ],
+   [
+    "Dec 2026",
+    "WASTE",
+    "KodRota 2026 team project"
+   ]
+  ],
+  "next": [
+   "Next block",
+   "Internship",
+   "Waiting for your team"
+  ]
+ },
+ "tr": {
+  "role": "Güvenlik, blokzincir ve backend",
+  "sub": "3. sınıf Bilgisayar Mühendisliği öğrencisi, Isparta",
+  "open": "Staj, part-time ve junior rollere açığım",
+  "proofTitle": "Sonuçlar",
+  "proof": [
+   [
+    "4",
+    "Türkiye dördüncüsü",
+    "TEKNOFEST 2025 Blokzincir"
+   ],
+   [
+    "5",
+    "Türkiye beşincisi",
+    "TEKNOFEST 2026 Blokzincir"
+   ],
+   [
+    "517",
+    "otomatik test, Kariyer Merkezi",
+    "Her kare bir test"
+   ]
+  ],
+  "stackTitle": "Kullandığım araçlar",
+  "stack": [
+   [
+    "Güvenlik",
+    [
+     "Wireshark",
+     "Nmap",
+     "Burp Suite",
+     "Autopsy",
+     "JWT",
+     "Delil zinciri"
+    ]
+   ],
+   [
+    "Blokzincir",
+    [
+     "Solidity",
+     "Ethereum",
+     "Solana",
+     "Hardhat",
+     "Web3.py",
+     "Merkle ağacı"
+    ]
+   ],
+   [
+    "Backend",
+    [
+     "Python",
+     "FastAPI",
+     "Node.js",
+     "SQLAlchemy",
+     "SQLite",
+     "WebSocket",
+     "Pytest"
+    ]
+   ],
+   [
+    "Web + Ops",
+    [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Docker",
+     "Linux",
+     "GitHub Actions"
+    ]
+   ]
+  ],
+  "projects": [
+   [
+    "muhur",
+    "MÜHÜR",
+    "Deepfake içeriği tespit eder, adli delili Ethereum'a mühürler. Güvenlik ve backend tarafında çalıştım.",
+    "Python",
+    [
+     "FastAPI",
+     "Solidity",
+     "Docker"
+    ],
+    "TEKNOFEST 2026, Türkiye 5.si"
+   ],
+   [
+    "blokaid",
+    "BLOKAID",
+    "Yardımları Solana üzerinde izlenebilir kılan bağış platformu prototipi. Güvenlik katmanını üstlendim.",
+    "Solana",
+    [
+     "AML paneli",
+     "KYC akışı"
+    ],
+    "TEKNOFEST 2025, Türkiye 4.sü"
+   ],
+   [
+    "waste",
+    "WASTE",
+    "Organik atık teslimini kaydeder, doğrular, ödüllendirir. Kayıtlar zincirleme özetle bağlıdır.",
+    "TypeScript",
+    [
+     "React",
+     "Express",
+     "Prisma"
+    ],
+    "Takım projesi, kodu gör"
+   ],
+   [
+    "kampus",
+    "Kampüs Etkinlikleri",
+    "JWT girişli, sahiplik kurallı ve belgelenmiş REST API'li tam kapsamlı etkinlik uygulaması.",
+    "JavaScript",
+    [
+     "React",
+     "Express",
+     "MongoDB"
+    ],
+    "Canlı uygulama"
+   ]
+  ],
+  "btn": [
+   "LinkedIn",
+   "E-posta"
+  ],
+  "chainTitle": [
+   "Şimdiye kadarki zincir",
+   "Her blok, bir öncekinin SHA-256 özetini taşır"
+  ],
+  "chain": [
+   [
+    "2024",
+    "Bilgisayar Mühendisliği",
+    "Süleyman Demirel Üniversitesi"
+   ],
+   [
+    "2025",
+    "BLOKAID, Türkiye 4.sü",
+    "TEKNOFEST Blokzincir finalisti"
+   ],
+   [
+    "Nis 2026",
+    "Cisco Network Technician",
+    "Kariyer yolu tamamlandı"
+   ],
+   [
+    "2026",
+    "MÜHÜR, Türkiye 5.si",
+    "TEKNOFEST Blokzincir finalisti"
+   ],
+   [
+    "Ara 2026",
+    "WASTE",
+    "KodRota 2026 takım projesi"
+   ]
+  ],
+  "next": [
+   "Sıradaki blok",
+   "Staj",
+   "Ekibinizi bekliyor"
+  ]
+ }
+}
