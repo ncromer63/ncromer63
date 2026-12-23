@@ -13,7 +13,7 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-tr-dark.svg"><img src="profile/cards/project-kampus-tr-light.svg" width="49%" alt="Kampüs Etkinlikleri. JWT girişli, sahiplik kurallı ve belgelenmiş REST API'li tam kapsamlı etkinlik uygulaması. Canlı uygulama"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-tr-dark.svg"><img src="profile/cards/live-tr-light.svg" width="100%" alt="2.622 son bir yıldaki katkı"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-tr-dark.svg"><img src="profile/cards/live-tr-light.svg" width="100%" alt="2.623 son bir yıldaki katkı"></picture></p>
 
 **Son güncellenen açık repolar**
 
