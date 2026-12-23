@@ -17,11 +17,11 @@
 
 **Recently updated public repos**
 
-- [seyit-web](https://github.com/ncromer63/seyit-web): Seyit telefon paneli (derlenmiş PWA) · JavaScript
-- [seyit](https://github.com/ncromer63/seyit): Seyit — Osmanlı masaüstü maskotu: namaz vakitleri, vazifeler, su, nasihat (Tauri, Windows) · TypeScript
-- [waste](https://github.com/ncromer63/waste): WASTE — organik atık teslimi, görevli doğrulaması, puan ve şeffaflık defteri (React, Express, Prisma) · TypeScript
-- [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri) · JavaScript
-- [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend) · TypeScript
+- [seyit-web](https://github.com/ncromer63/seyit-web): Phone panel for Seyit, a desktop companion app · JavaScript
+- [seyit](https://github.com/ncromer63/seyit): Desktop companion for Windows: tasks, prayer times, water and focus reminders · TypeScript
+- [waste](https://github.com/ncromer63/waste): Organic waste delivery app with staff verification, rewards and a transparency ledger · TypeScript
+- [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri): Campus events app with login and a REST API · JavaScript
+- [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend): Campus Events frontend, midterm project · TypeScript
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-en-dark.svg"><img src="profile/cards/chain-en-light.svg" width="100%" alt="2024, Computer Engineering, Süleyman Demirel University. 2025, BLOKAID, 4th in Türkiye, TEKNOFEST Blockchain finalist. Apr 2026, Cisco Network Technician, Career path completed. 2026, MÜHÜR, 5th in Türkiye, TEKNOFEST Blockchain finalist. Dec 2026, WASTE, KodRota 2026 team project. Next block, Internship, Waiting for your team"></picture></p>
 

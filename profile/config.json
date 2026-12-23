@@ -203,12 +203,16 @@
    "active": "active days",
    "streak": "days in the longest streak",
    "repos": "Recently updated public repos"
-  }
+  },
+  "blk": [
+   "prev",
+   "hash"
+  ]
  },
  "tr": {
   "role": "Güvenlik, blokzincir ve backend",
   "sub": "3. sınıf Bilgisayar Mühendisliği öğrencisi, Isparta",
-  "open": "Staj, part-time ve junior rollere açığım",
+  "open": "Staj, yarı zamanlı ve başlangıç seviyesi rollere açığım",
   "proofTitle": "Sonuçlar",
   "proof": [
    [
@@ -264,7 +268,7 @@
     ]
    ],
    [
-    "Web + Ops",
+    "Web, sistem",
     [
      "JavaScript",
      "TypeScript",
@@ -396,6 +400,36 @@
    "active": "aktif gün",
    "streak": "günlük en uzun seri",
    "repos": "Son güncellenen açık repolar"
+  },
+  "blk": [
+   "önceki",
+   "özet"
+  ]
+ },
+ "repoText": {
+  "waste": {
+   "en": "Organic waste delivery app with staff verification, rewards and a transparency ledger",
+   "tr": "Organik atık teslimi, görevli doğrulaması, ödüller ve şeffaflık defteri"
+  },
+  "seyit-web": {
+   "en": "Phone panel for Seyit, a desktop companion app",
+   "tr": "Masaüstü maskotu Seyit'in telefon paneli"
+  },
+  "kampus-etkinlikleri": {
+   "en": "Campus events app with login and a REST API",
+   "tr": "Girişli ve REST API'li kampüs etkinlikleri uygulaması"
+  },
+  "omernacar-frontend": {
+   "en": "Campus Events frontend, midterm project",
+   "tr": "Kampüs Etkinlikleri arayüzü, vize projesi"
+  },
+  "Adam_Asmaca_v1": {
+   "en": "Hangman game",
+   "tr": "Adam asmaca oyunu"
+  },
+  "seyit": {
+   "en": "Desktop companion for Windows: tasks, prayer times, water and focus reminders",
+   "tr": "Windows masaüstü maskotu: görevler, namaz vakitleri, su ve odak hatırlatmaları"
   }
  }
 }

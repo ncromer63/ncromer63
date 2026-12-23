@@ -94,7 +94,7 @@ const cards = {
     [...B, null].forEach((c, i) => { const [x, y] = pos(i), e = c ? c.row : L.next; b += r(x, y, W, H, c ? t.chip : t.bg, 12, `stroke="${c ? t.bd : t.ac}" stroke-width="2.5" ${c ? "" : 'stroke-dasharray="9 8"'}`);
       if (c) b += `<g ${an("f", 1 + i * .8)}><rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="none" stroke="${t.hi}" stroke-width="4"/></g>`;
       b += tx(x + 20, y + 34, e[0], 19, t.ac, "b") + tx(x + 20, y + 65, e[1], 26, t.tx, "b") + tx(x + 20, y + 92, e[2], 20, t.mu); if (wd(e[1], 26, "b") > W - 36 || wd(e[2], 20) > W - 36) console.warn("TASMA", e);
-      if (c) { b += mono(x + 20, y + 128, "prev " + c.prev.slice(0, 7), 16, t.mu) + mono(x + 178, y + 128, "hash " + c.hash.slice(0, 7), 16, t.ac); const s = new Px(); for (let a = 0; a < 4; a++) for (let d = 0; d < 4; d++) s.add(t.lv[Math.min(4, Math.floor(parseInt(c.hash[a * 4 + d], 16) / 3.3))], "k", (1 + i * .8 + (a + d) * .06).toFixed(2), x + W - 58 + a * 10, y + 92 + d * 10, 7); b += s.out(); }
+      if (c) { b += mono(x + 20, y + 128, L.blk[0] + " " + c.prev.slice(0, 7), 16, t.mu) + mono(x + 178, y + 128, L.blk[1] + " " + c.hash.slice(0, 7), 16, t.ac); const s = new Px(); for (let a = 0; a < 4; a++) for (let d = 0; d < 4; d++) s.add(t.lv[Math.min(4, Math.floor(parseInt(c.hash[a * 4 + d], 16) / 3.3))], "k", (1 + i * .8 + (a + d) * .06).toFixed(2), x + W - 58 + a * 10, y + 92 + d * 10, 7); b += s.out(); }
       else b += [0, 1, 2].map(k => `<g ${an("g", k * .4, 2)}>${r(x + 20 + k * 22, y + 114, 13, 13, t.ac, 3)}</g>`).join(""); });
     return svg(1280, 446, t, B.map(c => c.row.join(", ")).concat(L.next.join(", ")).join(". "), b);
   },
@@ -112,12 +112,12 @@ const cards = {
   ...Object.fromEntries(["linkedin", "email"].map((k, i) => ["link-" + k, (L, t) => svg(630, 84, t, L.btn[i], r(28, 32, 20, 20, t.ac, 5) + tx(64, 52, L.btn[i], 28, t.tx, "b") + `<g ${an("g", i * .5, 2.4)}>${tx(600, 52, "→", 28, t.ac, "b", 'text-anchor="end"')}</g>`)]))
 };
 fs.mkdirSync(D + "/cards", { recursive: true }); const saved = {};
-const repos = L => LIVE.repos.length ? [`**${L.live.repos}**`, "", ...LIVE.repos.map(p => `- [${p.name}](${p.url})${p.description ? ": " + p.description.replace(/[\r\n<>[\]]/g, " ") : ""}${p.language ? ` · ${p.language}` : ""}`)].join("\n") : "";
+const repos = (L, l) => LIVE.repos.length ? [`**${L.live.repos}**`, "", ...LIVE.repos.map(p => ({ ...p, description: C.repoText[p.name]?.[l] ?? (l === "en" ? p.description : null) })).map(p => `- [${p.name}](${p.url})${p.description ? ": " + p.description.replace(/[\r\n<>[\]]/g, " ") : ""}${p.language ? ` · ${p.language}` : ""}`)].join("\n") : "";
 for (const l of ["en", "tr"]) {
   const L = C[l], alt = {}; saved[l] = build(L.chain).map(b => b.hash);
   for (const k in cards) for (const th of ["dark", "light"]) { const s = cards[k](L, T[th]); alt[k] = s.match(/aria-label="([^"]*)"/)[1]; fs.writeFileSync(`${D}/cards/${k}-${l}-${th}.svg`, s); }
   const pic = (k, w, href) => { const p = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${k}-${l}-dark.svg"><img src="profile/cards/${k}-${l}-light.svg" width="${w}" alt="${alt[k]}"></picture>`; return href ? `<a href="${href}">${p}</a>` : p; };
   const pair = a => `<p align="center">\n${a.join("\n")}\n</p>`, pr = L.projects.map(p => pic("project-" + p[0], "49%", C.urls[p[0]]));
-  fs.writeFileSync(`${D}/../${l === "en" ? "README.md" : "README.tr.md"}`, [`<p align="right">${l === "en" ? '<b>English</b> · <a href="README.tr.md">Türkçe</a>' : '<a href="README.md">English</a> · <b>Türkçe</b>'}</p>`, ...["header", "proof"].map(k => `<p>${pic(k, "100%")}</p>`), pair(pr), ...(LIVE ? [`<p>${pic("live", "100%")}</p>`, repos(L)] : []), `<p>${pic("chain", "100%")}</p>`, `<p>${pic("stack", "100%")}</p>`, pair(["linkedin", "email"].map(k => pic("link-" + k, "49%", C.links[k]))), fs.readFileSync(`${D}/details.${l}.md`, "utf8").trim()].join("\n\n") + "\n");
+  fs.writeFileSync(`${D}/../${l === "en" ? "README.md" : "README.tr.md"}`, [`<p align="right">${l === "en" ? '<b>English</b> · <a href="README.tr.md">Türkçe</a>' : '<a href="README.md">English</a> · <b>Türkçe</b>'}</p>`, ...["header", "proof"].map(k => `<p>${pic(k, "100%")}</p>`), pair(pr), ...(LIVE ? [`<p>${pic("live", "100%")}</p>`, repos(L, l)] : []), `<p>${pic("chain", "100%")}</p>`, `<p>${pic("stack", "100%")}</p>`, pair(["linkedin", "email"].map(k => pic("link-" + k, "49%", C.links[k]))), fs.readFileSync(`${D}/details.${l}.md`, "utf8").trim()].join("\n\n") + "\n");
 }
 fs.writeFileSync(D + "/chain.json", JSON.stringify(saved, null, 1));

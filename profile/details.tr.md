@@ -2,7 +2,7 @@
 <summary><b>Proje detayları (düz metin)</b></summary>
 
 **MÜHÜR**, adli deepfake tespiti ve blokzincir delil sicili (TEKNOFEST 2026 finalisti)
-- FastAPI üzerinde API güvenlik katmanı: JWT, bcrypt, rate limiting, CORS kuralları ve API anahtarı doğrulaması
+- FastAPI üzerinde API güvenlik katmanı: JWT, bcrypt, istek sınırlama, CORS kuralları ve API anahtarı doğrulaması
 - Web3.py ile Solidity delil siciline bağlantı; SHA-256 özetleri ve Merkle ağacıyla toplu tescil
 - Docker Compose ile paketleme; Pytest ve Hardhat testleri GitHub Actions'ta çalışır
 - Kod şimdilik özel; mülakatta üzerinden geçebilirim
