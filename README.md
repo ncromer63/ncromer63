@@ -13,15 +13,15 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-en-dark.svg"><img src="profile/cards/project-kampus-en-light.svg" width="49%" alt="Campus Events. Full-stack event app with JWT login, ownership rules and a documented REST API. Open live app"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="2,626 contributions in the last year"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="2,661 contributions in the last year"></picture></p>
 
 **Recently updated public repos**
 
+- [seyit-maskot](https://github.com/ncromer63/seyit-maskot): Seyit: Windows masaüstünde yaşayan Osmanlı efendisi. Vazife, namaz vakti ve odak yardımcısı (Tauri 2). · TypeScript
 - [seyit-web](https://github.com/ncromer63/seyit-web): Phone panel for Seyit, a desktop companion app · JavaScript
 - [waste](https://github.com/ncromer63/waste): Organic waste delivery app with staff verification, rewards and a transparency ledger · TypeScript
 - [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri): Campus events app with login and a REST API · JavaScript
 - [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend): Campus Events frontend, midterm project · TypeScript
-- [Adam_Asmaca_v1](https://github.com/ncromer63/Adam_Asmaca_v1): Hangman game · Java
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-en-dark.svg"><img src="profile/cards/chain-en-light.svg" width="100%" alt="2024, Computer Engineering, Süleyman Demirel University. 2025, BLOKAID, 4th in Türkiye, TEKNOFEST Blockchain finalist. Apr 2026, Cisco Network Technician, Career path completed. 2026, MÜHÜR, 5th in Türkiye, TEKNOFEST Blockchain finalist. Dec 2026, haci, release candidate, Privacy-first personal assistant. Dec 2026, WASTE, KodRota 2026 team project"></picture></p>
 
