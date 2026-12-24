@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-en-dark.svg"><img src="profile/cards/header-en-light.svg" width="100%" alt="Ömer Nacar. Security, blockchain and backend. 3rd-year Computer Engineering student, Isparta, Türkiye. Open to internship, part-time and junior roles."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-en-dark.svg"><img src="profile/cards/header-en-light.svg" width="100%" alt="Ömer Nacar. Security, blockchain and backend. 3rd-year Computer Engineering student, Isparta, Türkiye. 2x TEKNOFEST Blockchain finalist."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proof-en-dark.svg"><img src="profile/cards/proof-en-light.svg" width="100%" alt="4th in Türkiye, TEKNOFEST 2025 Blockchain. 5th in Türkiye, TEKNOFEST 2026 Blockchain. 517 automated tests in Career Hub, One square per test"></picture></p>
 
@@ -23,7 +23,7 @@
 - [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri): Campus events app with login and a REST API · JavaScript
 - [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend): Campus Events frontend, midterm project · TypeScript
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-en-dark.svg"><img src="profile/cards/chain-en-light.svg" width="100%" alt="2024, Computer Engineering, Süleyman Demirel University. 2025, BLOKAID, 4th in Türkiye, TEKNOFEST Blockchain finalist. Apr 2026, Cisco Network Technician, Career path completed. 2026, MÜHÜR, 5th in Türkiye, TEKNOFEST Blockchain finalist. Dec 2026, WASTE, KodRota 2026 team project. Next block, Internship, Waiting for your team"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-en-dark.svg"><img src="profile/cards/chain-en-light.svg" width="100%" alt="2024, Computer Engineering, Süleyman Demirel University. 2025, BLOKAID, 4th in Türkiye, TEKNOFEST Blockchain finalist. Apr 2026, Cisco Network Technician, Career path completed. 2026, MÜHÜR, 5th in Türkiye, TEKNOFEST Blockchain finalist. Dec 2026, haci, release candidate, Privacy-first personal assistant. Dec 2026, WASTE, KodRota 2026 team project"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-en-dark.svg"><img src="profile/cards/stack-en-light.svg" width="100%" alt="Security: Wireshark, Nmap, Burp Suite, Autopsy, JWT, Chain of custody. Blockchain: Solidity, Ethereum, Solana, Hardhat, Web3.py, Merkle trees. Backend: Python, FastAPI, Node.js, SQLAlchemy, SQLite, WebSocket, Pytest. Web + Ops: JavaScript, TypeScript, React, Docker, Linux, GitHub Actions"></picture></p>
 

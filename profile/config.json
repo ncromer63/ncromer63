@@ -15,7 +15,7 @@
  "en": {
   "role": "Security, blockchain and backend",
   "sub": "3rd-year Computer Engineering student, Isparta, Türkiye",
-  "open": "Open to internship, part-time and junior roles",
+  "open": "2x TEKNOFEST Blockchain finalist",
   "proofTitle": "Results",
   "proof": [
    [
@@ -186,14 +186,14 @@
    ],
    [
     "Dec 2026",
+    "haci, release candidate",
+    "Privacy-first personal assistant"
+   ],
+   [
+    "Dec 2026",
     "WASTE",
     "KodRota 2026 team project"
    ]
-  ],
-  "next": [
-   "Next block",
-   "Internship",
-   "Waiting for your team"
   ],
   "live": {
    "locale": "en-US",
@@ -212,7 +212,7 @@
  "tr": {
   "role": "Güvenlik, blokzincir ve backend",
   "sub": "3. sınıf Bilgisayar Mühendisliği öğrencisi, Isparta",
-  "open": "Staj, yarı zamanlı ve başlangıç seviyesi rollere açığım",
+  "open": "2 kez TEKNOFEST Blokzincir finalisti",
   "proofTitle": "Sonuçlar",
   "proof": [
    [
@@ -383,14 +383,14 @@
    ],
    [
     "Ara 2026",
+    "haci, sürüm adayı",
+    "Gizlilik öncelikli kişisel asistan"
+   ],
+   [
+    "Ara 2026",
     "WASTE",
     "KodRota 2026 takım projesi"
    ]
-  ],
-  "next": [
-   "Sıradaki blok",
-   "Staj",
-   "Ekibinizi bekliyor"
   ],
   "live": {
    "locale": "tr-TR",

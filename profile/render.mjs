@@ -91,12 +91,12 @@ const cards = {
   chain(L, t) {
     const B = build(L.chain), W = 376, H = 148, G = 40; let b = title(t, ...L.chainTitle); const pos = i => [36 + (i % 3) * (W + G), 82 + Math.floor(i / 3) * (H + 44)];
     const y1 = 82 + H / 2, y2 = y1 + H + 44, my = 82 + H + 22; b += `<path d="M36 ${y1}H1256V${my}H18V${y2}H1244" fill="none" stroke="${t.bd}" stroke-width="4"/><path d="M36 ${y1}H1256V${my}H18V${y2}H1244" fill="none" stroke="${t.ac}" stroke-width="3" stroke-dasharray="8 20" ${an("dash", 0, 4)}/>`;
-    [...B, null].forEach((c, i) => { const [x, y] = pos(i), e = c ? c.row : L.next; b += r(x, y, W, H, c ? t.chip : t.bg, 12, `stroke="${c ? t.bd : t.ac}" stroke-width="2.5" ${c ? "" : 'stroke-dasharray="9 8"'}`);
+    [...B, ...(L.next ? [null] : [])].forEach((c, i) => { const [x, y] = pos(i), e = c ? c.row : L.next; b += r(x, y, W, H, c ? t.chip : t.bg, 12, `stroke="${c ? t.bd : t.ac}" stroke-width="2.5" ${c ? "" : 'stroke-dasharray="9 8"'}`);
       if (c) b += `<g ${an("f", 1 + i * .8)}><rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="none" stroke="${t.hi}" stroke-width="4"/></g>`;
       b += tx(x + 20, y + 34, e[0], 19, t.ac, "b") + tx(x + 20, y + 65, e[1], 26, t.tx, "b") + tx(x + 20, y + 92, e[2], 20, t.mu); if (wd(e[1], 26, "b") > W - 36 || wd(e[2], 20) > W - 36) console.warn("TASMA", e);
       if (c) { b += mono(x + 20, y + 128, L.blk[0] + " " + c.prev.slice(0, 7), 16, t.mu) + mono(x + 178, y + 128, L.blk[1] + " " + c.hash.slice(0, 7), 16, t.ac); const s = new Px(); for (let a = 0; a < 4; a++) for (let d = 0; d < 4; d++) s.add(t.lv[Math.min(4, Math.floor(parseInt(c.hash[a * 4 + d], 16) / 3.3))], "k", (1 + i * .8 + (a + d) * .06).toFixed(2), x + W - 58 + a * 10, y + 92 + d * 10, 7); b += s.out(); }
       else b += [0, 1, 2].map(k => `<g ${an("g", k * .4, 2)}>${r(x + 20 + k * 22, y + 114, 13, 13, t.ac, 3)}</g>`).join(""); });
-    return svg(1280, 446, t, B.map(c => c.row.join(", ")).concat(L.next.join(", ")).join(". "), b);
+    return svg(1280, 446, t, B.map(c => c.row.join(", ")).concat(L.next ? [L.next.join(", ")] : []).join(". "), b);
   },
   stack(L, t) {
     let b = title(t, L.stackTitle), d = 0;

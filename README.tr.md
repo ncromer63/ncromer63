@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-tr-dark.svg"><img src="profile/cards/header-tr-light.svg" width="100%" alt="Ömer Nacar. Güvenlik, blokzincir ve backend. 3. sınıf Bilgisayar Mühendisliği öğrencisi, Isparta. Staj, yarı zamanlı ve başlangıç seviyesi rollere açığım."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-tr-dark.svg"><img src="profile/cards/header-tr-light.svg" width="100%" alt="Ömer Nacar. Güvenlik, blokzincir ve backend. 3. sınıf Bilgisayar Mühendisliği öğrencisi, Isparta. 2 kez TEKNOFEST Blokzincir finalisti."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/proof-tr-dark.svg"><img src="profile/cards/proof-tr-light.svg" width="100%" alt="4 Türkiye dördüncüsü, TEKNOFEST 2025 Blokzincir. 5 Türkiye beşincisi, TEKNOFEST 2026 Blokzincir. 517 otomatik test, Kariyer Merkezi, Her kare bir test"></picture></p>
 
@@ -23,7 +23,7 @@
 - [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri): Girişli ve REST API'li kampüs etkinlikleri uygulaması · JavaScript
 - [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend): Kampüs Etkinlikleri arayüzü, vize projesi · TypeScript
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-tr-dark.svg"><img src="profile/cards/chain-tr-light.svg" width="100%" alt="2024, Bilgisayar Mühendisliği, Süleyman Demirel Üniversitesi. 2025, BLOKAID, Türkiye 4.sü, TEKNOFEST Blokzincir finalisti. Nis 2026, Cisco Network Technician, Kariyer yolu tamamlandı. 2026, MÜHÜR, Türkiye 5.si, TEKNOFEST Blokzincir finalisti. Ara 2026, WASTE, KodRota 2026 takım projesi. Sıradaki blok, Staj, Ekibinizi bekliyor"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/chain-tr-dark.svg"><img src="profile/cards/chain-tr-light.svg" width="100%" alt="2024, Bilgisayar Mühendisliği, Süleyman Demirel Üniversitesi. 2025, BLOKAID, Türkiye 4.sü, TEKNOFEST Blokzincir finalisti. Nis 2026, Cisco Network Technician, Kariyer yolu tamamlandı. 2026, MÜHÜR, Türkiye 5.si, TEKNOFEST Blokzincir finalisti. Ara 2026, haci, sürüm adayı, Gizlilik öncelikli kişisel asistan. Ara 2026, WASTE, KodRota 2026 takım projesi"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-tr-dark.svg"><img src="profile/cards/stack-tr-light.svg" width="100%" alt="Güvenlik: Wireshark, Nmap, Burp Suite, Autopsy, JWT, Delil zinciri. Blokzincir: Solidity, Ethereum, Solana, Hardhat, Web3.py, Merkle ağacı. Backend: Python, FastAPI, Node.js, SQLAlchemy, SQLite, WebSocket, Pytest. Web, sistem: JavaScript, TypeScript, React, Docker, Linux, GitHub Actions"></picture></p>
 
