@@ -13,12 +13,12 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-tr-dark.svg"><img src="profile/cards/project-kampus-tr-light.svg" width="49%" alt="Kampüs Etkinlikleri. JWT girişli, sahiplik kurallı ve belgelenmiş REST API'li tam kapsamlı etkinlik uygulaması. Canlı uygulama"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-tr-dark.svg"><img src="profile/cards/live-tr-light.svg" width="100%" alt="2.661 son bir yıldaki katkı"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-tr-dark.svg"><img src="profile/cards/live-tr-light.svg" width="100%" alt="2.824 son bir yıldaki katkı"></picture></p>
 
 **Son güncellenen açık repolar**
 
-- [seyit-maskot](https://github.com/ncromer63/seyit-maskot) · TypeScript
 - [seyit-web](https://github.com/ncromer63/seyit-web): Masaüstü maskotu Seyit'in telefon paneli · JavaScript
+- [seyit-maskot](https://github.com/ncromer63/seyit-maskot) · TypeScript
 - [waste](https://github.com/ncromer63/waste): Organik atık teslimi, görevli doğrulaması, ödüller ve şeffaflık defteri · TypeScript
 - [kampus-etkinlikleri](https://github.com/ncromer63/kampus-etkinlikleri): Girişli ve REST API'li kampüs etkinlikleri uygulaması · JavaScript
 - [omernacar-frontend](https://github.com/ncromer63/omernacar-frontend): Kampüs Etkinlikleri arayüzü, vize projesi · TypeScript
