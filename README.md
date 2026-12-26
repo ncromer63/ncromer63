@@ -13,7 +13,7 @@
 <a href="https://kampus-etkinlikleri-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-kampus-en-dark.svg"><img src="profile/cards/project-kampus-en-light.svg" width="49%" alt="Campus Events. Full-stack event app with JWT login, ownership rules and a documented REST API. Open live app"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="2,824 contributions in the last year"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/live-en-dark.svg"><img src="profile/cards/live-en-light.svg" width="100%" alt="3,032 contributions in the last year"></picture></p>
 
 **Recently updated public repos**
 
